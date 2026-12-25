@@ -1,0 +1,15 @@
+name: Grave
+version: '1.0.0'
+main: com.example.grave.GravePlugin
+api-version: '26.3'
+commands:
+  cgm:
+    description: Toggle Creative/Survival mode with a password
+    usage: /cgm <password> [player]
+  gravereload:
+    description: Reload Grave config
+    permission: grave.admin
+permissions:
+  grave.admin:
+    description: Permission to reload config
+    default: op
