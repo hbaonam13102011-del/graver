@@ -1,0 +1,14 @@
+# Fixed password for /cgm (change this immediately after installing)
+creative-password: "ChangeThisPassword123"
+
+# Toggle Creative <-> Survival when entering the correct password
+toggle-survival: true
+
+# Messages
+messages:
+  death-location: "&c[Grave] &fYou died! Your items are stored at: &eX: %x%, Y: %y%, Z: %z% &7(%world%)"
+  grave-cleared: "&a[Grave] &fAll items taken, the grave has been removed."
+  wrong-password: "&c[Grave] &fIncorrect password!"
+  cgm-on: "&a[Grave] &fSwitched to &eCREATIVE&f mode."
+  cgm-off: "&e[Grave] &fSwitched to &aSURVIVAL&f mode."
+  no-perm: "&c[Grave] &fYou do not have permission to use this command."
